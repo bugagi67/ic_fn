@@ -1,0 +1,15 @@
+.button_add {
+    background-color: #0aa1ff;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.button_add:hover {
+    background-color: #0a8ed9;
+    cursor: pointer;
+}

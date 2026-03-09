@@ -1,0 +1,46 @@
+.overlay_card {
+    position: absolute;
+    background-color: rgba(169, 169, 169, 0.658);
+    width: 70%;
+    height: 80vh;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.wrapper_card {
+    position: absolute;
+    background-color: #fff;
+    width: 40%;
+    height: 80vh;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 30px 40px;
+    overflow: auto;
+    font-size: 1.8rem;
+    text-align: start;
+}
+
+.close_modal {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.close_modal:hover {
+    font-size: 2.2rem;
+}
+
+.categories_card {
+    font-size: 1.8rem;
+}
+
+.phone_item {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}

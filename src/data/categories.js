@@ -1,0 +1,15 @@
+export const CATEGORIES = [
+  { value: "Крепеж", id: "fasteners" },
+  { value: "Пневматический инструмент", id: "pneumatic_tools" },
+  { value: "Режущий инструмент", id: "cutting_tools" },
+  { value: "Компрессорное оборудование", id: "compressor_equipment" },
+  { value: "Измерительный инструмент", id: "measuring_instrument" },
+  { value: "Расходные материалы", id: "supplies" },
+  { value: "Электроинструмент", id: "power_tools" },
+  { value: "Ручной инструмент", id: "hand_tools" },
+  { value: "Автомобильное оборудование", id: "automotive_equipment" },
+  { value: "Сварочное оборудование", id: "welding_equipment" },
+  { value: "Гибочный и пробивной инструмент", id: "bending" },
+  { value: "Промышленная мебель", id: "industrial_furniture" },
+  { value: "Абразив", id: "Abrasive" },
+];

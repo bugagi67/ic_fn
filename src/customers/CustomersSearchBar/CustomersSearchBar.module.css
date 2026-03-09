@@ -1,0 +1,26 @@
+.search_container {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.search_bar {
+    width: 60%;
+    padding: 10px 20px;
+    font-size: 1.8rem;
+    border: 1px solid #d6d6d6;
+    border-radius: 4px;
+}
+
+.category {
+    width: 35%;
+    padding: 10px 20px;
+    font-size: 1.8rem;
+    border: 1px solid #d6d6d6;
+    border-radius: 4px;
+}
+
+.placeholder {
+    color: #999
+}

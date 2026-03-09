@@ -1,0 +1,27 @@
+.supplier_item_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border: 1px solid #d6d6d6;
+    height: 90px;
+    margin-bottom: 20px;
+}
+
+.name {
+    font-size: 2rem;
+    text-align: start;
+}
+
+.category {
+    color: #f12e2e;
+    font-size: 1.4rem;
+}
+
+.wrapper_crud {
+    width: 10%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    border-left: 1px solid #999;
+}
